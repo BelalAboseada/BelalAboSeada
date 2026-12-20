@@ -1,14 +1,14 @@
 {
  "username": "BelalAboseada",
- "generated_at": "2026-12-19T12:29:46Z",
+ "generated_at": "2026-12-20T12:36:29Z",
  "range": {
-  "start": "2025-12-14",
-  "end": "2026-12-19"
+  "start": "2025-12-21",
+  "end": "2026-12-20"
  },
- "total_contributions": 1750,
- "active_days": 138,
- "current_streak": 71,
- "longest_streak": 71,
+ "total_contributions": 1737,
+ "active_days": 135,
+ "current_streak": 72,
+ "longest_streak": 72,
  "best_day": {
   "date": "2026-09-26",
   "count": 141
@@ -16,7 +16,7 @@
  "monthly": [
   {
    "month": "2025-12",
-   "total": 45
+   "total": 31
   },
   {
    "month": "2026-01",
@@ -64,45 +64,10 @@
   },
   {
    "month": "2026-12",
-   "total": 50
+   "total": 51
   }
  ],
  "days": [
-  {
-   "date": "2025-12-14",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-15",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-16",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-17",
-   "count": 1,
-   "level": 1
-  },
-  {
-   "date": "2025-12-18",
-   "count": 7,
-   "level": 1
-  },
-  {
-   "date": "2025-12-19",
-   "count": 4,
-   "level": 1
-  },
-  {
-   "date": "2025-12-20",
-   "count": 2,
-   "level": 1
-  },
   {
    "date": "2025-12-21",
    "count": 9,
@@ -1920,6 +1885,11 @@
   },
   {
    "date": "2026-12-19",
+   "count": 1,
+   "level": 1
+  },
+  {
+   "date": "2026-12-20",
    "count": 0,
    "level": 0
   }
